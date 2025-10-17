@@ -1,0 +1,15 @@
+-- CREATE TABLE users (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     username VARCHAR(100) NOT NULL UNIQUE,
+--     password VARCHAR(255) NOT NULL,
+--     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+-- );
+
+-- CREATE TABLE pegawai (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     nama VARCHAR(100),
+--     jabatan VARCHAR(100),
+--     alamat TEXT,
+--     telepon VARCHAR(20),
+--     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+-- );
